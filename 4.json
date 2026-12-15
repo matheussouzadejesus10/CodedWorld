@@ -4,9 +4,9 @@
     "BodyColors": {
       "LeftArm": "#ffea00",
       "RightArm": "#ffea00",
-      "LeftLeg": "#ffa600",
-      "RightLeg": "#ffa600",
-      "Torso": "#ffa600",
+      "LeftLeg": "#ff0000",
+      "RightLeg": "#ff0000",
+      "Torso": "#ff0000",
       "Head": "#ffea00"
     }
   }
