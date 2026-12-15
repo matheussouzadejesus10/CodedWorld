@@ -1,0 +1,13 @@
+{
+  "Character": {
+    "Name": "BluTheDev",
+    "BodyColors": {
+      "LeftArm": "#ffea00",
+      "RightArm": "#ffea00",
+      "LeftLeg": "#ffa600",
+      "RightLeg": "#ffa600",
+      "Torso": "#ffa600",
+      "Head": "#ffea00"
+    }
+  }
+}
