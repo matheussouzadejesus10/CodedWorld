@@ -238,14 +238,14 @@
 	  "name": "UiButton",
 	  "pos": [6.0, 310.0],
 	  "size": [235.0, 76.0],
-	  "rot": 0,
+	  "rot": 0
 	},
 	{
 	  "type": "UiLabel",
 	  "name": "UiLabel",
 	  "pos": [6.0, 610.0],
 	  "size": [235.0, 76.0],
-	  "rot": 0,
+	  "rot": 0
 	},
 	{
 	  "type": "Hint",
