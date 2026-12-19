@@ -17,6 +17,32 @@
 	  "texture": "Grass"
 	},
 	{
+		"type": "LuaScript",
+		"is_module": true,
+		"name": "Utilidades",
+		"source": "local Util = {}; Util.DanoBase = 25; function Util.DarBoasVindas(nome) print('Bem-vindo ao jogo, ' .. nome) end; return Util"
+	},
+	{
+		"type": "LuaScript",
+		"name": "MainScript",
+		"source": "local Util = require(game['World']['Utilidades']); print('Dano:', Util.DanoBase); Util.DarBoasVindas('Matheus')"
+	},
+	{
+		"type": "LuaScript",
+		"name": "print_script",
+		"source": "connect(game['PlayerGui']['UiButton'], 'pressed', function() print('test') game['PlayerGui']['UiButton'].text = 'Creating Button!' wait(1) Instance.new('UiButton',game['PlayerGui']).position = Vector2(90,90) end)"
+	},
+	{
+		"type": "LuaScript",
+		"name": "print_script1",
+		"source": "local p = game.Players:GetLocalPlayer(); if p then print('Player: ' .. p.Name); p:Create_TopbarButton('test') else print('Server or Loading...') end"
+	},
+	{
+		"type": "LuaScript",
+		"name": "print_script1",
+		"source": "local p = game.Players:GetLocalPlayer(); if p then connect(p:Get_TopbarButton('test'), 'pressed', function() print('test') end) else print('Server or Loading...') end"
+	},
+	{
 	  "type": "SpawnPosition",
 	  "name": "part1",
 	  "pos": [0, -0.5, 0],
@@ -168,14 +194,6 @@
 	  "color": [0.5, 0.5, 0.5]
 	},
 	{
-	  "type": "Part",
-	  "name": "part10",
-	  "pos": [28.6, 1.5, 0],
-	  "size": [2, 0.6, 3],
-	  "rot": [0, 0, 0],
-	  "color": [0.5, 0.5, 0.5]
-	},
-	{
 	  "type": "Text3d",
 	  "name": "part11",
 	  "pos": [23, 4, 0],
@@ -187,11 +205,21 @@
 	},
 	{
 	  "type": "Text3d",
+	  "name": "part14",
+	  "pos": [25, 2, 3],
+	  "size": [1, 1, 1],
+	  "rot": [0, 0, 0],
+	  "text": "Lua Test",
+	  "billboard": true,
+	  "font_size": 103
+	},
+	{
+	  "type": "Text3d",
 	  "name": "part12",
 	  "pos": [0, 4, -4],
 	  "size": [1, 1, 1],
 	  "rot": [0, 0, 0],
-	  "text": "Stairs Map",
+	  "text": "Template Map test",
 	  "font_size": 103
 	},
 	{
@@ -203,5 +231,27 @@
 	  "text": "By: Matheus205794",
 	  "font_size": 50
 	}
-  ]
+  ],
+  "playergui": [
+	{
+	  "type": "UiButton",
+	  "name": "UiButton",
+	  "pos": [6.0, 310.0],
+	  "size": [235.0, 76.0],
+	  "rot": 0
+	},
+	{
+	  "type": "UiLabel",
+	  "name": "UiLabel",
+	  "pos": [6.0, 610.0],
+	  "size": [235.0, 76.0],
+	  "rot": 0
+	},
+	{
+	  "type": "Hint",
+	  "name": "UiLabel",
+	  "time": 10,
+	  "text": "My First Map, By: Matheus205794"
+	}
+ ]
 }
