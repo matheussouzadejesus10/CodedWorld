@@ -17,32 +17,6 @@
 	  "texture": "Grass"
 	},
 	{
-		"type": "LuaScript",
-		"is_module": true,
-		"name": "Utilidades",
-		"source": "local Util = {}; Util.DanoBase = 25; function Util.DarBoasVindas(nome) print('Bem-vindo ao jogo, ' .. nome) end; return Util"
-	},
-	{
-		"type": "LuaScript",
-		"name": "MainScript",
-		"source": "local Util = require(game['World']['Utilidades']); print('Dano:', Util.DanoBase); Util.DarBoasVindas('Matheus')"
-	},
-	{
-		"type": "LuaScript",
-		"name": "print_script",
-		"source": "connect(game['PlayerGui']['UiButton'], 'pressed', function() print('test') game['PlayerGui']['UiButton'].text = 'Creating Button!' wait(1) Instance.new('UiButton',game['PlayerGui']).position = Vector2(90,90) end)"
-	},
-	{
-		"type": "LuaScript",
-		"name": "print_script1",
-		"source": "local p = game.Players:GetLocalPlayer(); if p then print('Player: ' .. p.Name); p:Create_TopbarButton('test') else print('Server or Loading...') end"
-	},
-	{
-		"type": "LuaScript",
-		"name": "print_script1",
-		"source": "local p = game.Players:GetLocalPlayer(); if p then connect(p:Get_TopbarButton('test'), 'pressed', function() print('test') end) else print('Server or Loading...') end"
-	},
-	{
 	  "type": "SpawnPosition",
 	  "name": "part1",
 	  "pos": [0, -0.5, 0],
@@ -208,16 +182,6 @@
 	  "size": [1, 1, 1],
 	  "rot": [0, 0, 0],
 	  "text": "Stairs Test",
-	  "billboard": true,
-	  "font_size": 103
-	},
-	{
-	  "type": "Text3d",
-	  "name": "part14",
-	  "pos": [25, 2, 3],
-	  "size": [1, 1, 1],
-	  "rot": [0, 0, 0],
-	  "text": "Lua Test",
 	  "billboard": true,
 	  "font_size": 103
 	},
