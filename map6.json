@@ -18,11 +18,11 @@
 	},
 	{
 	  "type": "Part",
-	  "name": "KillBrick",
-	  "pos": [0, -3, 0],
-	  "size": [10, 1, 1],
+	  "name": "part1",
+	  "pos": [0, -8, 0],
+	  "size": [10, 1, 10],
 	  "rot": [0, 0, 0],
-	  "color": [255, 0 , 0],
+	  "color": [0, 0.5, 0.1],
 	  "can_collide": true,
 	  "texture": "Grass"
 	},
