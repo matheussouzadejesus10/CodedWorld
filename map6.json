@@ -16,7 +16,7 @@
 		   "type": "LuaScript",
 		   "name": "BrickScript2",
          "is_module": false,
-		   "source": "local part = game['World']['killbrick']; connect(part, 'Touched', function(plr) print('Objeto que tocou:', hit.name) end)"
+		   "source": "local part = game['World']['killbrick']; connect(part, 'Touched', function(plr) print('Objeto que tocou:', plr.Name) end)"
 	   },
       {
          "type":"Part",
