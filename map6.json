@@ -9,7 +9,7 @@
       {
 		   "type": "LuaScript",
 		   "name": "MainScript",
-		   "source": "local part = game['World']['killbrick']; while wait(0.5) do wait(0.3) part.Rotation.y = part.Rotation.y + 0.4 end"
+		   "source": "local part = game['World']['killbrick']; while wait(0.5) do wait(0.3) part.Rotation.Y = part.Rotation.Y + 0.4 end"
 	   },
       {
          "type":"Part",
