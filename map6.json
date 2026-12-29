@@ -22,9 +22,8 @@
 	  "pos": [0, -8, 0],
 	  "size": [20, 1, 20],
 	  "rot": [0, 0, 0],
-	  "color": [0, 0.5, 0.1],
-	  "can_collide": true,
-	  "texture": "Grass"
+	  "color": [255, 0, 0],
+	  "can_collide": true
 	},
 	{
 	  "type": "SpawnPosition",
