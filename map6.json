@@ -37,7 +37,7 @@
          "name":"BasePlate",
          "pos":[
             0,
-            1,
+            -8,
             0
          ],
          "size":[
@@ -63,7 +63,7 @@
          "name":"killbrick",
          "pos":[
             0,
-            -6,
+            -4,
             0
          ],
          "size":[
