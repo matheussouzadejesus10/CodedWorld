@@ -10,7 +10,7 @@
 		   "type": "LuaScript",
 		   "name": "BrickScript",
          "is_module": false,
-		   "source": "local part = game['World']['killbrick']; while task.wait(0.5) do task.wait(0.3) part.Rotation.Y = part.Rotation.Y + 0.4 end"
+		   "source": "local part = game['World']['killbrick']; while task.wait(0.5) do task.wait(0.3) part.Rotation.y = part.Rotation.y + 0.4 end"
 	   },
       {
          "type":"Part",
