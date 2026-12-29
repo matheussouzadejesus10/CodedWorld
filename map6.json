@@ -86,8 +86,7 @@
             0,
             0
          ],
-         "can_collide":true,
-         "texture":"Grass"
+         "can_collide":true
       },
       {
          "type":"SpawnPosition",
