@@ -13,6 +13,12 @@
 		   "source": "local part = game['World']['killbrick']; while task.wait(0.01) do part.Rotation = part.Rotation + Vector3(0, 0.5, 0) end"
 	   },
       {
+		   "type": "LuaScript",
+		   "name": "BrickScript2",
+         "is_module": false,
+		   "source": "local part = game['World']['killbrick']; connect(part, 'Touched', function(plr) print('Objeto que tocou:', hit.name) end)"
+	   },
+      {
          "type":"Part",
          "name":"part1",
          "pos":[
