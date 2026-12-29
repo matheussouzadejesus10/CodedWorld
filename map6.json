@@ -1,83 +1,183 @@
 {
-  "place_setting": [
-	{
-	  "place_name": "KillBrick Survive",
-	  "place_author": "Matheus205794"
-	}
-  ],
-  "world": [
-	{
-	  "type": "Part",
-	  "name": "part1",
-	  "pos": [0, -1, 0],
-	  "size": [10, 1, 10],
-	  "rot": [0, 0, 0],
-	  "color": [0, 0.5, 0.1],
-	  "can_collide": true,
-	  "texture": "Grass"
-	},
-	{
-	  "type": "Part",
-	  "name": "BasePlate",
-	  "pos": [0, -8, 0],
-	  "size": [20, 1, 20],
-	  "rot": [0, 0, 0],
-	  "color": [0, 0.5, 0.1],
-	  "can_collide": true,
-	  "texture": "Grass"
-	},
-	{
-	  "type": "Part",
-	  "name": "killbrick",
-	  "pos": [0, -9, 0],
-	  "size": [20, 1, 1],
-	  "rot": [0, 0, 0],
-	  "color": [255, 0, 0],
-	  "can_collide": true,
-	  "texture": "Grass"
-	},
-	{
-	  "type": "SpawnPosition",
-	  "name": "part1",
-	  "pos": [0, -0.5, 0],
-	  "size": [2, 0.5, 2],
-	  "rot": [0, 0, 0],
-	  "color": [0.5, 0.5, 0.5],
-	  "can_collide": true,
-	  "texture": "Dirt"
-	},
-	{
-	  "type": "Npc",
-	  "name": "Matheus205794's Npc",
-	  "pos": [3, -0.4, -3],
-	  "size": [1, 1, 1],
-	  "rot": [0, -60, 0],
-	  "bodycolors": {
-		  "LeftArm": "#0004ff",
-		  "RightArm": "#0004ff",
-		  "LeftLeg": "#383838",
-		  "RightLeg": "#383838",
-		  "Torso": "#00aaff",
-		  "Head": "#0004ff"
-	  }
-	},
-	{
-	  "type": "Text3d",
-	  "name": "part12",
-	  "pos": [0, 4, -4],
-	  "size": [1, 1, 1],
-	  "rot": [0, 0, 0],
-	  "text": "Template Map test",
-	  "font_size": 103
-	},
-	{
-	  "type": "Text3d",
-	  "name": "part13",
-	  "pos": [0, 3.5, -4],
-	  "size": [1, 1, 1],
-	  "rot": [0, 0, 0],
-	  "text": "By: Matheus205794",
-	  "font_size": 50
-	}
-  ]
+   "place_setting":[
+      {
+         "place_name":"KillBrick Survive",
+         "place_author":"Matheus205794"
+      }
+   ],
+   "world":[
+      {
+         "type":"Part",
+         "name":"part1",
+         "pos":[
+            0,
+            -1,
+            0
+         ],
+         "size":[
+            10,
+            1,
+            10
+         ],
+         "rot":[
+            0,
+            0,
+            0
+         ],
+         "color":[
+            0,
+            0.5,
+            0.1
+         ],
+         "can_collide":true,
+         "texture":"Grass"
+      },
+      {
+         "type":"Part",
+         "name":"BasePlate",
+         "pos":[
+            0,
+            -8,
+            0
+         ],
+         "size":[
+            20,
+            1,
+            20
+         ],
+         "rot":[
+            0,
+            0,
+            0
+         ],
+         "color":[
+            0,
+            0.5,
+            0.1
+         ],
+         "can_collide":true,
+         "texture":"Grass"
+      },
+      {
+         "type":"Part",
+         "name":"killbrick",
+         "pos":[
+            0,
+            -9,
+            0
+         ],
+         "size":[
+            20,
+            1,
+            1
+         ],
+         "rot":[
+            0,
+            0,
+            0
+         ],
+         "color":[
+            255,
+            0,
+            0
+         ],
+         "can_collide":true,
+         "texture":"Grass"
+      },
+      {
+         "type":"SpawnPosition",
+         "name":"part1",
+         "pos":[
+            0,
+            -0.5,
+            0
+         ],
+         "size":[
+            2,
+            0.5,
+            2
+         ],
+         "rot":[
+            0,
+            0,
+            0
+         ],
+         "color":[
+            0.5,
+            0.5,
+            0.5
+         ],
+         "can_collide":true,
+         "texture":"Dirt"
+      },
+      {
+         "type":"Npc",
+         "name":"Matheus205794's Npc",
+         "pos":[
+            3,
+            -0.4,
+            -3
+         ],
+         "size":[
+            1,
+            1,
+            1
+         ],
+         "rot":[
+            0,
+            -60,
+            0
+         ],
+         "bodycolors":{
+            "LeftArm":"#0004ff",
+            "RightArm":"#0004ff",
+            "LeftLeg":"#383838",
+            "RightLeg":"#383838",
+            "Torso":"#00aaff",
+            "Head":"#0004ff"
+         }
+      },
+      {
+         "type":"Text3d",
+         "name":"part12",
+         "pos":[
+            0,
+            4,
+            -4
+         ],
+         "size":[
+            1,
+            1,
+            1
+         ],
+         "rot":[
+            0,
+            0,
+            0
+         ],
+         "text":"Template Map test",
+         "font_size":103
+      },
+      {
+         "type":"Text3d",
+         "name":"part13",
+         "pos":[
+            0,
+            3.5,
+            -4
+         ],
+         "size":[
+            1,
+            1,
+            1
+         ],
+         "rot":[
+            0,
+            0,
+            0
+         ],
+         "text":"By: Matheus205794",
+         "font_size":50
+      }
+   ]
 }
